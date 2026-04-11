@@ -1,8 +1,6 @@
 # Champions Tables
 
-Tables with Pokemon that are available in Champions.
-
-Availability based on [Serebii](https://www.serebii.net/pokemonchampions/pokemon.shtml) (as of 2026-04-11)
+Tables with Pokemon that are available in Champions. Availability based on [Serebii](https://www.serebii.net/pokemonchampions/pokemon.shtml) (as of 2026-04-11)
 
 - [Speed Tiers](./regulation/m-a/speedtiers.md)
 
