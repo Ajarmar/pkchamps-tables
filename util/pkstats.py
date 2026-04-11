@@ -3,8 +3,10 @@ import pokebase as pb
 import pyperclip
 from math import floor
 
-def get_speeds(pk: str) -> dict[str, int]:
-    base_stat: int = pb.pokemon(pk).stats[5].base_stat
+stat_map = {'hp': 0, 'atk': 1, 'def': 2, 'spatk': 3, 'spdef': 4, 'speed': 5}
+
+def get_stats(pk: str, stat: str) -> dict[str, int]:
+    base_stat: int = pb.pokemon(pk).stats[stat_map[stat]].base_stat
     stat_neutral: int = floor(((2 * base_stat + 31) * 50) / 100) + 5
     stat_min: int = floor(stat_neutral * 0.9)
     stat_max: int = floor((floor(((2 * base_stat + 31 + 32) * 50) / 100) + 5) * 1.1)
@@ -18,5 +20,5 @@ def copy_stats(stats: dict[str, int]):
     pyperclip.copy(f" | {stats['max']} | {stats['neutral']} | {stats['min']}")
 
 if __name__ == "__main__":
-    stats = get_speeds(sys.argv[1])
+    stats = get_stats(sys.argv[1], 'speed')
     print_stats(stats)
