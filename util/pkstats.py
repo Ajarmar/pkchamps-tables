@@ -10,7 +10,7 @@ def get_stats(pk: str, stat: str) -> dict[str, int]:
         base_stat: int = pb.pokemon(pk).stats[stat_map[stat]].base_stat
         stat_neutral: int = floor(((2 * base_stat + 31) * 50) / 100) + 5
         stat_min: int = floor(stat_neutral * 0.9)
-        stat_max: int = floor((floor(((2 * base_stat + 31 + 32) * 50) / 100) + 5) * 1.1)
+        stat_max: int = floor((floor(((2 * base_stat + 31 + floor(252/4)) * 50) / 100) + 5) * 1.1)
         stats = {'base': base_stat, 'neutral': stat_neutral, 'min': stat_min, 'max': stat_max}
         return stats
     except AttributeError:
