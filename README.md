@@ -14,3 +14,19 @@ Tables from prerelease (outdated information). To be updated
 - [Tailwind](./prerelease/tailwind.md)
 - [Trick Room](./prerelease/trickroom.md)
 - [Redirection moves](./prerelease/redirect.md)
+
+## Scripts
+
+Scripts tested with Python 3.14.3
+
+To use scripts in the util/ folder:
+
+```bash
+# Set up and activate venv
+$ cd <repo-root>/util # or somewhere else
+$ python -m venv venv
+$ source venv/bin/activate
+
+# Install requirements
+$ pip install -r requirements.txt
+```
