@@ -242,7 +242,7 @@ hatterene
 mr-rime
 runerigus
 alcremie
-morpeko-full-belly-mode
+morpeko-full-belly
 dragapult
 wyrdeer
 kleavor
