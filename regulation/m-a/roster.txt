@@ -208,7 +208,7 @@ trevenant
 gourgeist-small
 gourgeist-average
 gourgeist-large
-gourgeist-jumbo
+gourgeist-super
 avalugg
 avalugg-hisui
 noivern
@@ -242,7 +242,7 @@ hatterene
 mr-rime
 runerigus
 alcremie
-morpeko
+morpeko-full-belly-mode
 dragapult
 wyrdeer
 kleavor
