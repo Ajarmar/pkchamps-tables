@@ -1,10 +1,16 @@
-# Pre-Champions Tables
+# Champions Tables
 
-Tables with Pokemon that have been confirmed for Champions and have certain moves.
+Tables with Pokemon that are available in Champions.
 
-Availability based on [Serebii](https://www.serebii.net/pokemonchampions/pokemon.shtml) (as of 2026-04-05)
+Availability based on [Serebii](https://www.serebii.net/pokemonchampions/pokemon.shtml) (as of 2026-04-11)
 
-- [Fake Out](./fakeout.md)
-- [Tailwind](./tailwind.md)
-- [Trick Room](./trickroom.md)
-- [Redirection moves](./redirect.md)
+- [Speed Tiers](./regulation/m-a/speedtiers.md)
+
+## Prerelease tables
+
+Tables from prerelease (outdated information). To be updated
+
+- [Fake Out](./prerelease/fakeout.md)
+- [Tailwind](./prerelease/tailwind.md)
+- [Trick Room](./prerelease/trickroom.md)
+- [Redirection moves](./prerelease/redirect.md)
