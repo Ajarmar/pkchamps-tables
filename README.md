@@ -29,4 +29,8 @@ $ source venv/bin/activate
 
 # Install requirements
 $ pip install -r requirements.txt
+
+# Make sure venv is active, run scripts
+$ which python
+$ python <whatever>
 ```
