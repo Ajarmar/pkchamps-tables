@@ -28,7 +28,13 @@ def speed_table_from_file(path: Path):
         if pk in special_names:
             pk = special_names[pk]
         pk_speed = pk_entry[1]
-        pk_table_line = string.capwords(f"{pk}", '-') + f" | {pk_speed['base']} | {pk_speed['max']} | {pk_speed['neutral']} | {pk_speed['min']}"
+        if pk.find('(Mega') == -1:
+            max_neutral_scarf = pk_speed['max_neutral_scarf']
+            max_scarf = pk_speed['max_scarf']
+        else:
+            max_neutral_scarf = "N/A"
+            max_scarf = "N/A"
+        pk_table_line = string.capwords(f"{pk}", '-') + f" | {pk_speed['base']} | {pk_speed['max']} | {pk_speed['max_neutral']} | {pk_speed['neutral']} | {pk_speed['min']} | {max_scarf} | {max_neutral_scarf}"
         pk_table_line = re.sub(
             r'-Mega(-[XYZ])?',
             r' (Mega\1)', 
