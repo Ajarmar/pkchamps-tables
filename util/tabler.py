@@ -4,6 +4,17 @@ import sys
 from pathlib import Path
 import pkstats
 
+special_names = {
+    'tauros-paldea-combat-breed': 'tauros-paldea-combat',
+    'tauros-paldea-blaze-breed': 'tauros-paldea-blaze',
+    'tauros-paldea-aqua-breed': 'tauros-paldea-aqua',
+    'gourgeist-average': 'gourgeist-medium',
+    'gourgeist-super': 'gourgeist-jumbo',
+    'mimikyu-busted': 'mimikyu',
+    'morpeko-full-belly': 'morpeko',
+    'maushold-family-of-three': 'maushold'
+    }
+
 def speed_table_from_file(path: Path):
     pokemon_list = []
     with path.open() as f:
@@ -14,6 +25,8 @@ def speed_table_from_file(path: Path):
     # Iterate through list with Pokemon sorted by base speed
     for pk_entry in sorted(pokemon_list, key=lambda pk_with_speed: pk_with_speed[1]['base'], reverse=True):
         pk = pk_entry[0]
+        if pk in special_names:
+            pk = special_names[pk]
         pk_speed = pk_entry[1]
         pk_table_line = string.capwords(f"{pk}", '-') + f" | {pk_speed['base']} | {pk_speed['max']} | {pk_speed['neutral']} | {pk_speed['min']}"
         pk_table_line = re.sub(
