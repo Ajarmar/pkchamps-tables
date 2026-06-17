@@ -198,6 +198,7 @@ clawitzer
 heliolisk
 tyrantrum
 aurorus
+sylveon
 hawlucha
 hawlucha-mega
 dedenne
