@@ -16,7 +16,8 @@ special_names = {
     }
 
 special_names_caps = {
-    'Mr-Rime': 'Mr. Rime'
+    'Mr-Rime': 'Mr. Rime',
+    'Mr-Mime': 'Mr. Mime'
 }
 
 def speed_table_from_file(path: Path):
