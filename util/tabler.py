@@ -12,7 +12,9 @@ special_names = {
     'gourgeist-super': 'gourgeist-jumbo',
     'mimikyu-busted': 'mimikyu',
     'morpeko-full-belly': 'morpeko',
-    'maushold-family-of-three': 'maushold'
+    'maushold-family-of-three': 'maushold',
+    'tatsugiri-stretchy': 'tatsugiri',
+    'tatsugiri-stretchy-mega': 'tatsugiri-mega'
     }
 
 special_names_caps = {
